@@ -64,6 +64,7 @@
         tabindex="0"
         class="carousel__slide">
       <div class="carousel__snapper">
+        <a href="https://www.voorbeeld.nl/pagina1" target="_blank" rel="noopener noreferrer" class="carousel__link">Open slide 1 in nieuw tabblad</a> <!-- hier is een hyperlink -->
         <a href="#carousel__slide4"
            class="carousel__prev">Go to last slide</a>
         <a href="#carousel__slide2"
@@ -73,7 +74,9 @@
     <li id="carousel__slide2"
         tabindex="0"
         class="carousel__slide">
-      <div class="carousel__snapper"></div>
+      <div class="carousel__snapper">
+        <a href="https://www.voorbeeld.nl/pagina2" target="_blank" rel="noopener noreferrer" class="carousel__link">Open slide 2 in nieuw tabblad</a> <!-- hier is een hyperlink -->
+      </div>
       <a href="#carousel__slide1"
          class="carousel__prev">Go to previous slide</a>
       <a href="#carousel__slide3"
@@ -82,7 +85,9 @@
     <li id="carousel__slide3"
         tabindex="0"
         class="carousel__slide">
-      <div class="carousel__snapper"></div>
+      <div class="carousel__snapper">
+        <a href="https://www.voorbeeld.nl/pagina3" target="_blank" rel="noopener noreferrer" class="carousel__link">Open slide 3 in nieuw tabblad</a> <!-- hier is een hyperlink -->
+      </div>
       <a href="#carousel__slide2"
          class="carousel__prev">Go to previous slide</a>
       <a href="#carousel__slide4"
@@ -91,7 +96,9 @@
     <li id="carousel__slide4"
         tabindex="0"
         class="carousel__slide">
-      <div class="carousel__snapper"></div>
+      <div class="carousel__snapper">
+        <a href="https://www.voorbeeld.nl/pagina4" target="_blank" rel="noopener noreferrer" class="carousel__link">Open slide 4 in nieuw tabblad</a> <!-- hier is een hyperlink -->
+      </div>
       <a href="#carousel__slide3"
          class="carousel__prev">Go to previous slide</a>
       <a href="#carousel__slide1"
@@ -119,7 +126,8 @@
     </ol>
   </aside>
 </section>
-<style> 
+
+<style>
 @keyframes tonext {
   75% {
     left: 0;
@@ -220,6 +228,7 @@ ol, li {
   scroll-behavior: smooth;
   scroll-snap-type: x mandatory;
 }
+
 /* HIER IS SLIDE CODE // HIER IS SLIDE CODE // HIER IS SLIDE CODE // HIER IS SLIDE CODE // HIER IS SLIDE CODE */
 .carousel__slide {
   position: relative;
@@ -230,6 +239,7 @@ ol, li {
   background-repeat: no-repeat;
   counter-increment: item;
 }
+
 #carousel__slide1 {
   background-image: url('BouwBedrijfBollenstreek/Images/Bitmap133.jpg'); /* VERVANG DEZE SHIT, NU METEEN!!! NU METEEN NU METEEN NU METEEN */
 }
@@ -245,6 +255,7 @@ ol, li {
 #carousel__slide4 {
   background-image: url('BouwBedrijfBollenstreek/Images/trap_met_raam.jpg');
 }
+
 .carousel__slide:before {
   /* content: counter(item); */
   position: absolute;
@@ -262,6 +273,17 @@ ol, li {
   width: 100%;
   height: 100%;
   scroll-snap-align: center;
+}
+
+/* NIEUW: maakt de hele slide klikbaar */
+.carousel__link {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  font-size: 0; /* tekst verbergen, alleen nuttig voor schermlezers */
+  cursor: pointer;
 }
 
 @media (hover: hover) {
@@ -360,7 +382,6 @@ ol, li {
 .carousel::after {
   background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpolygon points='100,50 20,100 20,0' fill='%23fff'/%3E%3C/svg%3E");
 }
-
 </style>
 
 
