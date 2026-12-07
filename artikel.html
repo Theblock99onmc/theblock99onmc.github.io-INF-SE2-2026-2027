@@ -5,9 +5,25 @@
     </head>
     <body>
 
-        
-        <script>
 
-        </script>
+    <div class="ContentContainer" id="ContentContainer_1"><!-- container for the main page content, contains all the main content for the page. --> 
+      <!-- Dit haalt de md-bestand genaamd artikel_01ab.md op en parset hem op het scherm. Sorry man ik kan niet meer -->
+      <div id="content"></div>
+      <script>
+          fetch('/artikel001.md')
+              .then(response => {
+                  if (!response.ok) throw new Error('Document niet gevonden');
+                  return response.text();
+              })
+              .then(markdown => {
+                  document.getElementById('content').innerHTML = marked.parse(markdown);
+              })
+              .catch(error => {
+                  console.error('Fout bij laden:', error);
+                  document.getElementById('content').innerHTML = '<p>Kan het document niet laden.</p>';
+              });
+      </script>
+
+    </div>
     </body>
  </html>
