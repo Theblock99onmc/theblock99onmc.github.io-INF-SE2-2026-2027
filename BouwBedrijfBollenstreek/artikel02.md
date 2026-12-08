@@ -7,3 +7,7 @@ Bouwbedrijf – Bollenstreek realiseert nieuwbouw, verbouw, onderhoud en meubel 
 
 # Bewijs van ons werk
 
+![glas-in-lood](/BouwBedrijfBollenstreek/Images/glas_in_lood-300x107.jpg)
+
+![Dak-kapel](/BouwBedrijfBollenstreek/Images/Dak-kapel-214x300.jpg)
+
