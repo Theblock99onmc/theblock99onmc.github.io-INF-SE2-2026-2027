@@ -141,8 +141,8 @@ Vergeet dit niet, anders springt de carrousel op het einde naar de verkeerde ple
 
 ## Stap 4: Testen
 
-1. Open het project in VS Code en start **Live Server** (knop *Go Live* rechtsonder).
-2. Open `artikel.html?artikel=artikel-02` (met jouw bestandsnaam).
+1. sla vooruitgang op en commit je verandering **MET EEN DUIDELIJKE COMMIT MESSAGE!**
+2. Wacht totdat de github page geupdate is en begin daarna met stap 3.
 3. Controleer:
    - [ ] De tekst en afbeeldingen staan er goed op.
    - [ ] De browsertab toont de titel van het artikel.
