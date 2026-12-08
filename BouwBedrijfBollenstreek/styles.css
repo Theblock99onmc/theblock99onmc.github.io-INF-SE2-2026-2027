@@ -187,26 +187,40 @@ ol, li {
   scroll-behavior: smooth;
   scroll-snap-type: x mandatory;
 }
-
+/*      */
 .carousel__slide {
   position: relative;
   flex: 0 0 100%;
   width: 100%;
-  background-color: #f99;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
   counter-increment: item;
 }
-
-.carousel__slide:nth-child(even) {
-  background-color: #99f;
+#carousel__slide1 {
+  background-image: url('/Images/Bitmap133.jpg'); /* VERVANG DEZE SHIT, NU METEEN!!! NU METEEN NU METEEN NU METEEN */
 }
 
+#carousel__slide2 {
+  background-image: url('/Images/glas_in_lood.jpg');
+}
+
+#carousel__slide3 {
+  background-image: url('/Images/Grachtweg6-300x204.jpg');
+}
+
+#carousel__slide4 {
+  background-image: url('/Images/trap_met_raam.jpg');
+}
+
+
 .carousel__slide:before {
-  content: counter(item);
+   /* content: counter(item); */
   position: absolute;
   top: 50%;
   left: 50%;
   transform: translate3d(-50%,-40%,70px);
-  color: #fff;
+  color: hsla(0, 0%, 100%, 0);
   font-size: 2em;
 }
 
