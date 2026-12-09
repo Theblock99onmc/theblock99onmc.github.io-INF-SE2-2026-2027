@@ -198,19 +198,19 @@ ol, li {
   counter-increment: item;
 }
 #carousel__slide1 {
-  background-image: url('/Images/Bitmap133.jpg'); /* VERVANG DEZE SHIT, NU METEEN!!! NU METEEN NU METEEN NU METEEN */
+  background-image: url('Images/Bitmap133.jpg'); /* VERVANG DEZE SHIT, NU METEEN!!! NU METEEN NU METEEN NU METEEN */
 }
 
 #carousel__slide2 {
-  background-image: url('/Images/glas_in_lood.jpg');
+  background-image: url('Images/glas_in_lood.jpg');
 }
 
 #carousel__slide3 {
-  background-image: url('/Images/Grachtweg6-300x204.jpg');
+  background-image: url('Images/Grachtweg6-300x204.jpg');
 }
 
 #carousel__slide4 {
-  background-image: url('/Images/trap_met_raam.jpg');
+  background-image: url('Images/trap_met_raam.jpg');
 }
 
 
