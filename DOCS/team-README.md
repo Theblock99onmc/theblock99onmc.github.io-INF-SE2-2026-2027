@@ -37,16 +37,21 @@ Gebruik een lokale webserver tijdens het testen. `file://`-links werken niet bet
 - `BouwBedrijfBollenstreek/artikelen/` — Markdown-artikelen
 - `BouwBedrijfBollenstreek/Images/` — projectafbeeldingen
 
-## Bekende verbeterpunten
-- `artikel-05` wordt in slide 5 genoemd, maar bestaat niet in de artikelenmap.
-- Slide 5 laadt hard-coded `artikel-02.md`, hoewel de titel naar artikel 5 verwijst.
-- `scripts.js` gebruikt geen pad naar `BouwBedrijfBollenstreek/artikelen/`.
-- Afbeeldingspaden en Markdown-links moeten lokaal en op GitHub Pages worden getest.
-- `artikel-03.md` en `artikel-04.md` bevatten nog Lorem Ipsum.
-- De foutmelding moet “artikel” noemen in plaats van “README.md”.
-- Sliden 2–4 moeten echte links, beschrijvende teksten en alt-teksten krijgen.
-- De database-keuze uit issue #14 moet worden vastgelegd.
-- Een hertest is nodig na het oplossen van het Markdown-probleem.
+## Status van de verbeteringen
+- De vier portfolio-items verwijzen naar de vier bestaande artikelen; titel,
+  afbeelding, alt-tekst en artikellink zijn per slide op elkaar afgestemd.
+- Artikelen worden uit `BouwBedrijfBollenstreek/artikelen/` geladen.
+- Artikelafbeeldingen gebruiken paden vanaf de projectmap, zoals `Images/foto.jpg`.
+- De foutmelding noemt het artikel en biedt een teruglink naar het portfolio.
+- De rootpagina verwijst door naar de actuele demonstratie in
+  `BouwBedrijfBollenstreek/`.
+- Databasebesluit (bevestigd op 9 december 2026): er is geen backend/database
+  nodig; de Markdown-artikelen laden en parsen via `artikel.html` volstaat.
+- Dit besluit moet nog in issue #14 worden geplaatst. Voorgestelde reactie:
+  “Databasebesluit: geen backend/database nodig. De portfolio-items verwijzen
+  naar Markdown-artikelen in `artikelen/`, die `artikel.html` laadt en parseert;
+  dit voldoet aan de klantwens.”
+- Lokale en gepubliceerde hertests moeten worden vastgelegd na publicatie.
 
 ## Hoe te testen
 Leg per test vast:
@@ -58,6 +63,34 @@ Leg per test vast:
 - Commit of screenshot dat het bewijs ondersteunt
 - Actie na een mislukte test
 
+### Lokale hertest — 9 december 2026
+
+Getest via de lokale HTTP-server op `http://localhost:8765/`:
+
+- `http://localhost:8765/BouwBedrijfBollenstreek/index.html`: alle vier
+  portfoliofoto's geladen; per
+  slide stemmen titel, afbeeldingstekst en link overeen met artikel 01 t/m 04.
+  Alle pijlen en bolletjes verwijzen naar bestaande slides; klikken op de
+  volgende-pijl verplaatste de carrousel naar slide 2.
+- `http://localhost:8765/BouwBedrijfBollenstreek/artikel.html?artikel=artikel-01`:
+  HTTP-loader toont titel en tekst. Het Markdown-bestand op
+  `http://localhost:8765/BouwBedrijfBollenstreek/artikelen/artikel-01.md`
+  geeft HTTP 200; de afbeelding op
+  `http://localhost:8765/BouwBedrijfBollenstreek/Images/Dak-kapel-732x1024.jpg`
+  geeft HTTP 200 en wordt in het artikel getoond.
+- `http://localhost:8765/BouwBedrijfBollenstreek/artikel.html?artikel=artikel-02`:
+  juiste titel en artikeltekst getoond.
+- `http://localhost:8765/BouwBedrijfBollenstreek/artikel.html?artikel=artikel-bestaat-niet`:
+  het Markdown-bestand geeft HTTP 404; de pagina toont een begrijpelijke
+  melding en teruglink naar het portfolio.
+- Met `prefers-reduced-motion: reduce`: `animation-name: none` en
+  `scroll-behavior: auto`; klikken op navigatiebolletje 3 veranderde de hash
+  naar `#carousel__slide3` en scrolde naar die slide.
+- De repository-root verwijst door naar `BouwBedrijfBollenstreek/`.
+
+De GitHub Pages-versie is nog niet opnieuw getest: wijzigingen moeten eerst
+worden gepubliceerd. Herhaal deze controles daarna op de live URL.
+
 Test minstens:
 1. Introductie-, Portfolio- en Contact-links
 2. Elke carrousel-slide
@@ -66,9 +99,10 @@ Test minstens:
 5. Openen van elk artikel
 6. Laden van afbeeldingen
 7. Teruglink naar het portfolio
-6. Niet-bestaand of ongeldig artikel
-7. Mobiele weergave
-8. De live GitHub Pages-versie na een push
+8. Niet-bestaand of ongeldig artikel
+9. Mobiele weergave
+10. Verminderde beweging (`prefers-reduced-motion`)
+11. De live GitHub Pages-versie na een push
 
 ## Taken en rollen
 - **Theblock99:** vindt en beheert issues en helpt werk uitvoeren.
@@ -91,12 +125,12 @@ Test minstens:
 
 ## Opleverchecklist
 - [ ] D, E, I en M bevatten alle vereiste rolbijdragen.
-- [ ] Carrousel, links en artikelbestanden verwijzen naar hetzelfde artikel.
+- [x] Carrousel, links en artikelbestanden verwijzen naar hetzelfde artikel.
 - [ ] Markdown-artikelen laden lokaal en via GitHub Pages.
 - [ ] Alle afbeeldingen laden en hebben passende tekstalternatieven.
-- [ ] Placeholderinhoud en Lorem Ipsum zijn verwijderd.
+- [x] Placeholderinhoud en Lorem Ipsum zijn verwijderd.
 - [ ] Gewone, moeilijke en foutgevallen zijn getest.
 - [ ] Hertests zijn geslaagd en gedocumenteerd.
-- [ ] Mobiele en toetsenbordtoegang zijn gecontroleerd.
+- [ ] Mobiele, toetsenbord- en verminderde-bewegingstoegang zijn gecontroleerd.
 - [ ] README en handleidingen beschrijven de actuele code.
 - [ ] Klantfeedback of een reden waarom deze ontbreekt is vastgelegd.

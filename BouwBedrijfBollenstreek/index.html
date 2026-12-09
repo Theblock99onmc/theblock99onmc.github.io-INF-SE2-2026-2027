@@ -1,5 +1,4 @@
 <!DOCTYPE html>
-<!-- Template version -->
 <html lang="nl-NL">
   
   <head>
@@ -8,20 +7,18 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     
     <!-- Stylesheet -->
-    <link href="styles.css" rel="stylesheet"><!-- andere link: BouwBedrijfBollenstreek/styles.css -->
+    <link href="styles.css" rel="stylesheet">
 
     <!-- Title & description -->
-    <title>(beta)BouwBedrijf-Bollenstreek</title><!--Versie: 0.1.4 ; laatst  versie bijgewerkt: 10:55, 7/12/2026-->
-    <meta name="description" content="">
+    <title>Bouwbedrijf Bollenstreek | Verbouw, onderhoud en maatwerk</title>
+    <meta name="description" content="Bouwbedrijf Bollenstreek verzorgt nieuwbouw, verbouw, onderhoud, interieurbouw en maatwerk in de Bollenstreek.">
 
     <!-- Other -->
-    <meta name="color-scheme" content="light dark">  <!-- support for light and dark mode via browser/OS -->  <!-- https://stephcraft.net/docs/meta -->
-    <!-- Opengraph rich preview support-->  <!-- https://ogp.me/ -->  <!-- https://search.google.com/test/rich-results -->
-    <meta name="theme-color" content="#FF7800">  <!-- Theme color is used for rich previews on platforms such as slack or discord -->
-    <meta name="og:site_name" content="https://www.bouwbedrijf-bollenstreek.nl/">
-    <meta name="og:title" content="Bouwbedrijf - Bollenstreek">
-    <meta name="og:description" content="...">
-    <!-- Aanpassen VOOR release --><meta name="og:url" content="https://theblock99onmc.github.io/theblock99onmc.github.io-INF-SE2-2026-2027/"> 
+    <meta name="theme-color" content="#FF7800">
+    <meta property="og:site_name" content="Bouwbedrijf Bollenstreek">
+    <meta property="og:title" content="Bouwbedrijf Bollenstreek | Verbouw, onderhoud en maatwerk">
+    <meta property="og:description" content="Bouwbedrijf Bollenstreek verzorgt nieuwbouw, verbouw, onderhoud, interieurbouw en maatwerk in de Bollenstreek.">
+    <meta property="og:url" content="https://theblock99onmc.github.io/theblock99onmc.github.io-INF-SE2-2026-2027/BouwBedrijfBollenstreek/">
     <meta property="og:locale" content="nl-NL">
     <meta property="og:type" content="website">  <!-- https://ogp.me/#types -->
 
@@ -40,7 +37,7 @@
       to the introduction, portfolio, and contact sections below.
     -->
     <header class="MainHeader" id="Header">
-      <h1 class="MainTitle"><a href="#"><b>Bouwbedrijf-Bollenstreek</b></a></h1>
+      <h1 class="MainTitle"><a href="#"><b>Bouwbedrijf Bollenstreek</b></a></h1>
       <nav class="MainNav"><!--navbar met section links i.p.v. file links -->
         <ul class="MainNavList">
           <li class="MainNavItem"><a href="#Introductie" class="MainNavLink">Introductie</a></li>
@@ -55,7 +52,7 @@
       <!-- Introduces the company and summarizes the construction and renovation services it offers. -->
       <section class="MainContent_Section" id="Introductie"><!-- Voor korte introductie, dus bijv. omschrijving en aangeboden diensten-->
         <h2 class="SectionTitle">Welkom bij Bouwbedrijf Bollenstreek</h2>
-        <p class="SectionText">Door continu te investeren in de kwaliteit en dienstverlening, het product en het kennisniveau, onderscheiden wij ons in de markt.   Wij putten uit jarenlange ervaring.Bouwbedrijf – Bollenstreek realiseert nieuwbouw, verbouw, onderhoud en meubel maatwerk.</p>
+        <p class="SectionText">Met jarenlange ervaring verzorgt Bouwbedrijf Bollenstreek nieuwbouw, verbouw, onderhoud, interieurbouw en maatwerk. We investeren continu in kwaliteit, dienstverlening en vakkennis.</p>
         <br>
         <p class="SectionText">Wij leveren de volgende diensten: </p>
         <ul class="SectionList">
@@ -74,77 +71,66 @@
       <section class="MainContent_Section" id="Portfolio"><!-- Voor Portfolio , bijv. gedane werken-->
         <h2 class="SectionTitle">Portfolio</h2>
         <!-- Slide links use fragment IDs; CSS handles the carousel movement without JavaScript. -->
-        <section class="carousel" aria-label="Gallery">
+        <section class="carousel" aria-label="Portfolio: projecten van Bouwbedrijf Bollenstreek">
   <ol class="carousel__viewport">
-    <li id="carousel__slide1"
-        tabindex="0"
-        class="carousel__slide">
+    <li id="carousel__slide1" class="carousel__slide">
+      <a href="artikel.html?artikel=artikel-01" class="carousel__item">
+        <img src="Images/Dak-kapel-732x1024.jpg" alt="Witte dakkapel met sierlijke houten details op een pannendak">
+        <span class="carousel__title">Een dakkapel in Lisse</span>
+      </a>
       <div class="carousel__snapper">
-        <a href="#carousel__slide5"
-           class="carousel__prev">Go to last slide</a>
-        <a href="#carousel__slide2"
-           class="carousel__next">Go to next slide</a>
+        <a href="#carousel__slide4" class="carousel__prev">Naar vorig project: slide 4</a>
+        <a href="#carousel__slide2" class="carousel__next">Naar volgend project: slide 2</a>
       </div>
     </li>
-    <li id="carousel__slide2"
-        tabindex="0"
-        class="carousel__slide">
-      <div class="carousel__snapper"></div>
-      <a href="#carousel__slide1"
-         class="carousel__prev">Go to previous slide</a>
-      <a href="#carousel__slide3"
-         class="carousel__next">Go to next slide</a>
+    <li id="carousel__slide2" class="carousel__slide">
+      <a href="artikel.html?artikel=artikel-02" class="carousel__item">
+        <img src="Images/Grachtweg6.jpg" alt="Maatwerk binnendeuren in een licht interieur">
+        <span class="carousel__title">Maatwerk binnendeuren</span>
+      </a>
+      <div class="carousel__snapper">
+        <a href="#carousel__slide1" class="carousel__prev">Naar vorig project: slide 1</a>
+        <a href="#carousel__slide3" class="carousel__next">Naar volgend project: slide 3</a>
+      </div>
     </li>
-    <li id="carousel__slide3"
-        tabindex="0"
-        class="carousel__slide">
-      <div class="carousel__snapper"></div>
-      <a href="#carousel__slide2"
-         class="carousel__prev">Go to previous slide</a>
-      <a href="#carousel__slide4"
-         class="carousel__next">Go to next slide</a>
+    <li id="carousel__slide3" class="carousel__slide">
+      <a href="artikel.html?artikel=artikel-03" class="carousel__item">
+        <img src="Images/glas_in_lood.jpg" alt="Kleurige glas-in-loodramen in binnendeuren">
+        <span class="carousel__title">Glas-in-lood als blikvanger</span>
+      </a>
+      <div class="carousel__snapper">
+        <a href="#carousel__slide2" class="carousel__prev">Naar vorig project: slide 2</a>
+        <a href="#carousel__slide4" class="carousel__next">Naar volgend project: slide 4</a>
+      </div>
     </li>
-    <li id="carousel__slide4"
-        tabindex="0"
-        class="carousel__slide">
-      <div class="carousel__snapper"></div>
-      <a href="#carousel__slide3"
-         class="carousel__prev">Go to previous slide</a>
-      <a href="#carousel__slide5"
-         class="carousel__next">Go to next slide</a>
+    <li id="carousel__slide4" class="carousel__slide">
+      <a href="artikel.html?artikel=artikel-04" class="carousel__item">
+        <img src="Images/trap_met_raam.jpg" alt="Houten trap met gedetailleerd glas-in-lood in de hal">
+        <span class="carousel__title">Trap en glas-in-lood in samenhang</span>
+      </a>
+      <div class="carousel__snapper">
+        <a href="#carousel__slide3" class="carousel__prev">Naar vorig project: slide 3</a>
+        <a href="#carousel__slide1" class="carousel__next">Naar eerste project: slide 1</a>
+      </div>
     </li>
- <li id="carousel__slide5" tabindex="0" class="carousel__slide">
-  <div class="carousel__snapper">
-    <div class="carousel__item carousel__markdown">
-      <div id="markdown-content" class="markdown-body">Laden…</div>
-      <a href="artikel.html?artikel=artikel-05" class="carousel__title">Titel van artikel 5</a>
-    </div>
-  </div>
-  <a href="#carousel__slide4" class="carousel__prev">Go to previous slide</a>
-  <a href="#carousel__slide1" class="carousel__next">Go to first slide</a>
-</li>
   </ol>
   <aside class="carousel__navigation">
     <ol class="carousel__navigation-list">
       <li class="carousel__navigation-item">
         <a href="#carousel__slide1"
-           class="carousel__navigation-button">Go to slide 1</a>
+           class="carousel__navigation-button">Naar slide 1</a>
       </li>
       <li class="carousel__navigation-item">
         <a href="#carousel__slide2"
-           class="carousel__navigation-button">Go to slide 2</a>
+           class="carousel__navigation-button">Naar slide 2</a>
       </li>
       <li class="carousel__navigation-item">
         <a href="#carousel__slide3"
-           class="carousel__navigation-button">Go to slide 3</a>
+           class="carousel__navigation-button">Naar slide 3</a>
       </li>
       <li class="carousel__navigation-item">
         <a href="#carousel__slide4"
-           class="carousel__navigation-button">Go to slide 4</a>
-      </li>
-      <li class="carousel__navigation-item">
-        <a href="#carousel__slide5" 
-          class="carousel__navigation-button">Go to slide 5</a>
+           class="carousel__navigation-button">Naar slide 4</a>
       </li>
     </ol>
   </aside>
@@ -155,7 +141,7 @@
       <section class="MainContent_Section" id="Contact" itemscope itemtype="https://schema.org/LocalBusiness"><!-- Voor contact formulier en e-mailadres -->
         <h2 class="SectionTitle">Contact</h2>
         <address class="SectionText"><!--Gemaakt om goed om te gaan met webcrawlers-->
-          <meta itemprop="name" content="Bouwbedrijf-Bollenstreek"><!--Onzichtbaar voor bezoekrs, maar wel zichtbaar voor webcrawlers -->
+          <meta itemprop="name" content="Bouwbedrijf Bollenstreek">
           <div itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
             <span itemprop="streetAddress">Grachtweg 35</span><br>
             <span itemprop="postalCode">2161 HL</span><br>
@@ -165,7 +151,7 @@
            <span> <b>E-mail:</b> <a href="mailto:info@bouwbedrijf-bollenstreek.nl" itemprop="email" >info@bouwbedrijf-bollenstreek.nl</a> </span><br>
           </div>
           <div id="KantoorTelefoon" itemprop="telephone">
-            <span><b>Kantoor:</b><a href="tel:+31252–412025" itemprop="telephone">0252 – 41 20 25</a></span><br>
+            <span><b>Kantoor:</b> <a href="tel:+31252412025" itemprop="telephone">0252 – 41 20 25</a></span><br>
           </div>
           <div id="DirecteTelefoon" data-nosnippet><!--Deze nummers horen niet in google zoeken te komen -->
             <span><b>Jacques:</b><a href="tel:+31654900615" >06 – 54 90 06 15</a></span><br>
@@ -180,30 +166,9 @@
       <!-- Closes the page with the business copyright notice. -->
     <footer class="MainFooter" id="Footer">
       <div>
-        <p class="MainFooter_Text">&copy; bouwbedrijf-bollenstreek, 2026</p>
+        <p class="MainFooter_Text">&copy; Bouwbedrijf Bollenstreek, 2026</p>
       </div>
     </footer>
-
-
-    <script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/dompurify@3.1.6/dist/purify.min.js"></script>
-<script>
-  async function laadMarkdown(url, targetId) {
-    const target = document.getElementById(targetId);
-    try {
-      const response = await fetch(url);
-      if (!response.ok) throw new Error(response.status);
-      const tekst = await response.text();
-      // DOMPurify haalt eventueel gevaarlijke HTML uit de markdown
-      target.innerHTML = DOMPurify.sanitize(marked.parse(tekst));
-    } catch (err) {
-      target.textContent = "Kon README.md niet laden.";
-      console.error(err);
-    }
-  }
-
-  laadMarkdown("https://theblock99onmc.github.io/theblock99onmc.github.io-INF-SE2-2026-2027/BouwBedrijfBollenstreek/artikelen/artikel-02.md", "markdown-content");
-</script>
 
 
   </body>

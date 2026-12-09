@@ -133,26 +133,6 @@ body a {
     scroll-snap-align: center;
   }
 }
-.carousel__markdown {
-  display: flex;
-  flex-direction: column;
-  width: 100%;
-  height: 100%;
-  padding: 1rem;
-  box-sizing: border-box;
-  background: #fff;
-  color: #222;
-  text-align: left;
-}
-
-.markdown-body {
-  flex: 1;
-  overflow-y: auto;      /* scrollen bij lange tekst */
-  line-height: 1.5;
-}
-
-.markdown-body img { max-width: 100%; }
-.markdown-body pre { overflow-x: auto; background: #f4f4f4; padding: .5rem; }
 body {
   padding: 0 1.25rem;
 }
@@ -211,27 +191,8 @@ ol, li {
   position: relative;
   flex: 0 0 100%;
   width: 100%;
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
   counter-increment: item;
 }
-#carousel__slide1 {
-  background-image: url('Images/Bitmap133.jpg'); /* VERVANG DEZE SHIT, NU METEEN!!! NU METEEN NU METEEN NU METEEN */
-}
-
-#carousel__slide2 {
-  background-image: url('Images/glas_in_lood.jpg');
-}
-
-#carousel__slide3 {
-  background-image: url('Images/Grachtweg6-300x204.jpg');
-}
-
-#carousel__slide4 {
-  background-image: url('Images/trap_met_raam.jpg');
-}
-
 
 .carousel__slide:before {
    /* content: counter(item); */
@@ -245,11 +206,13 @@ ol, li {
 
 .carousel__snapper {
   position: absolute;
+  z-index: 1;
   top: 0;
   left: 0;
   width: 100%;
   height: 100%;
   scroll-snap-align: center;
+  pointer-events: none;
 }
 
 @media (hover: hover) {
@@ -266,9 +229,17 @@ ol, li {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  /* Keep the slides stationary for visitors who request reduced motion. */
+  .carousel__viewport {
+    scroll-behavior: auto;
+  }
+
   .carousel__snapper {
     animation-name: none;
+  }
+
+  .carousel__title,
+  .carousel__navigation-button {
+    transition: none;
   }
 }
 
@@ -320,12 +291,12 @@ ol, li {
 
 .carousel::before,
 .carousel__prev {
-  left: -1rem;
+  left: 1rem;
 }
 
 .carousel::after,
 .carousel__next {
-  right: -1rem;
+  right: 1rem;
 }
 
 .carousel::before,
@@ -351,11 +322,14 @@ ol, li {
   background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpolygon points='100,50 20,100 20,0' fill='%23fff'/%3E%3C/svg%3E");
 }
 .carousel__item {
-  position: relative;      /* nodig om de titel over de afbeelding te leggen */
+  position: absolute;
+  inset: 0;
   display: block;
   width: 100%;
   height: 100%;
   overflow: hidden;
+  z-index: 0;
+  color: inherit;
 }
 
 .carousel__item img {
@@ -363,6 +337,20 @@ ol, li {
   width: 100%;
   height: 100%;
   object-fit: cover;       /* afbeelding vult het vlak zonder vervorming */
+}
+
+.carousel__prev,
+.carousel__next {
+  z-index: 2;
+  pointer-events: auto;
+}
+
+.carousel__item:focus-visible,
+.carousel__prev:focus-visible,
+.carousel__next:focus-visible,
+.carousel__navigation-button:focus-visible {
+  outline: 3px solid #ff8200;
+  outline-offset: -4px;
 }
 
 /* De titel staat standaard verborgen onderaan de afbeelding */

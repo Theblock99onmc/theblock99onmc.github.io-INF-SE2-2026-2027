@@ -1,16 +1,7 @@
-# Wat maakt ons anders?
-Door continu te investeren in de kwaliteit en dienstverlening, het product en het kennisniveau, onderscheiden wij ons in de markt.   
+# Maatwerk binnendeuren
 
--Wij putten uit jarenlange ervaring.
+Deze binnendeuren geven het interieur een rustige uitstraling, met paneeldetails en beslag die passen bij het karakter van de ruimte.
 
--Bouwbedrijf – Bollenstreek realiseert nieuwbouw, verbouw, onderhoud en meubel maatwerk.
+## Details die het verschil maken
 
-## Onze prachtige resultaten
-
-In deze carousel van afbeeldingen kunt u het prachtige werk aanschouwen 
-dat wij voor onze tevreden klanten hebben geleverd.
-
-Horen wij ook van u?
-
-
-
+De foto toont hoe maatwerk deuren en omlijstingen een samenhangend geheel vormen. Bij interieurwerk stemmen we materiaal, verhoudingen en afwerking zorgvuldig af op de ruimte.
