@@ -29,7 +29,10 @@
     
   </head>
 
-  
+
+
+
+
 
   <body>
     <!--
@@ -110,12 +113,12 @@
       <a href="#carousel__slide5"
          class="carousel__next">Go to next slide</a>
     </li>
-    <li id="carousel__slide5" tabindex="0" class="carousel__slide">
+ <li id="carousel__slide5" tabindex="0" class="carousel__slide">
   <div class="carousel__snapper">
-    <a href="artikel.html?artikel=artikel-05" class="carousel__item">
-      <img src="README.md" alt="Omschrijving"> <!-- HIER IS DE SOURCE VAN artikel02         Hier markdown portfolio plaatsen-->
-      <span class="carousel__title">Titel van artikel 5</span>
-    </a>
+    <div class="carousel__item carousel__markdown">
+      <div id="markdown-content" class="markdown-body">Laden…</div>
+      <a href="artikel.html?artikel=artikel-05" class="carousel__title">Titel van artikel 5</a>
+    </div>
   </div>
   <a href="#carousel__slide4" class="carousel__prev">Go to previous slide</a>
   <a href="#carousel__slide1" class="carousel__next">Go to first slide</a>
@@ -180,6 +183,28 @@
         <p class="MainFooter_Text">&copy; bouwbedrijf-bollenstreek, 2026</p>
       </div>
     </footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/dompurify@3.1.6/dist/purify.min.js"></script>
+<script>
+  async function laadMarkdown(url, targetId) {
+    const target = document.getElementById(targetId);
+    try {
+      const response = await fetch(url);
+      if (!response.ok) throw new Error(response.status);
+      const tekst = await response.text();
+      // DOMPurify haalt eventueel gevaarlijke HTML uit de markdown
+      target.innerHTML = DOMPurify.sanitize(marked.parse(tekst));
+    } catch (err) {
+      target.textContent = "Kon README.md niet laden.";
+      console.error(err);
+    }
+  }
+
+  laadMarkdown("README.md", "markdown-content");
+</script>
+
 
   </body>
 </html>
